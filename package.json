@@ -1,0 +1,1 @@
+{"engines":{"node":">=22"},"main":"main.ts","name":"makefun-haunted-sign-v2","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
